@@ -17,3 +17,4 @@ El método `mostrarDatos()` muestra en consola los datos del estudiante, sus not
 En el método `main` se crean tres objetos `Estudiante`, se cargan sus datos y se muestran los resultados de cada uno.
 
 ## Captura de ejecución
+<img width="442" height="511" alt="image" src="https://github.com/user-attachments/assets/22275fa3-322f-4406-8678-73b84d974256" />
